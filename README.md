@@ -198,3 +198,7 @@ passes against exactly this compose stack.
 - **One calendar surface** — `/temporal/calendars` is the only calendar in the product: month grid + spaces/sharing/security + 14-day agenda + flights/publishes, all rendered from the UTP timeline. The legacy `/calendar` route permanently redirects there; no other page renders or owns a calendar.
 - **Every mutation audited** — append-only `ActivityLog` written inside the same transaction as the change.
 - **Defense in depth** — API-key and session auth share one permission-checked service layer; row-level tenancy checks re-verify org ownership even after the gate passes.
+
+## Maintainer
+
+Conceived, specified and maintained by **Bipin Kumar** ([github.com/bipinkumar09](https://github.com/bipinkumar09)) at [Echelonx Ventures](https://github.com/echelonx-ventures).
